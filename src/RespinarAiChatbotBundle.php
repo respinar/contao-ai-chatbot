@@ -12,8 +12,27 @@ declare(strict_types=1);
 
 namespace Respinar\AiChatbotBundle;
 
-use Symfony\Component\HttpKernel\Bundle\Bundle;
+use Symfony\Component\DependencyInjection\ContainerBuilder;
+use Symfony\Component\DependencyInjection\Loader\Configurator\ContainerConfigurator;
+use Symfony\Component\HttpKernel\Bundle\AbstractBundle;
 
-class RespinarAiChatbotBundle extends Bundle
+class RespinarAiChatbotBundle extends AbstractBundle
 {
+    public function prependExtension(ContainerConfigurator $configurator, ContainerBuilder $container): void
+    {
+        $configurator->extension('framework', [
+            'rate_limiter' => [
+                'respinar_ai_chatbot' => [
+                    'policy' => 'sliding_window',
+                    'limit' => 10,
+                    'interval' => '1 minute',
+                ],
+            ],
+        ]);
+    }
+
+    public function loadExtension(array $config, ContainerConfigurator $configurator, ContainerBuilder $container): void
+    {
+        $configurator->import('../config/services.yaml');
+    }
 }
