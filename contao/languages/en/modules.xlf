@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/modules.php" source-language="en">
+    <body>
+      <trans-unit id="MOD.ai_chatbot.0">
+        <source>AI chatbot</source>
+      </trans-unit>
+      <trans-unit id="MOD.ai_chatbot.1">
+        <source>Set the chat window title and configure OpenAI.</source>
+      </trans-unit>
+      <trans-unit id="FMD.ai_chatbot.0">
+        <source>AI chatbot</source>
+      </trans-unit>
+      <trans-unit id="FMD.ai_chatbot.1">
+        <source>Adds a floating chat window to the page.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

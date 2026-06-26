@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/default.php" source-language="en">
+    <body>
+      <trans-unit id="MSC.aiChatbot.title">
+        <source>AI assistant</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.open">
+        <source>Open chat</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.close">
+        <source>Close chat</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.greeting">
+        <source>Hi! How can I help you today?</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.message">
+        <source>Type a message…</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.send">
+        <source>Send message</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.you">
+        <source>You</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.waiting">
+        <source>Waiting for a reply…</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.unavailable">
+        <source>The chat service is currently unavailable. Please try again later.</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.error">
+        <source>No reply received. Please try again.</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.notice">
+        <source>AI can make mistakes. Check important information.</source>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.rateLimit">
+        <source>Too many messages. Please wait a minute and try again.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/tl_ai_chatbot.php" source-language="en">
+    <body>
+      <trans-unit id="tl_ai_chatbot.aiChatbot_legend">
+        <source>AI chatbot</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.openAi_legend">
+        <source>OpenAI</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotTitle.0">
+        <source>Chatbot title</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotTitle.1">
+        <source>Shown in the chat window unless the frontend module has a headline. Leave blank to use the translated default.</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotEnabled.0">
+        <source>Enable the AI chatbot</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotEnabled.1">
+        <source>Allow visitors on all sites to send messages to OpenAI. API usage may incur charges.</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotModel.0">
+        <source>OpenAI model ID</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotModel.1">
+        <source>Enter a text model ID available to your OpenAI project that supports the Responses API.</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotInstructions.0">
+        <source>Chatbot instructions</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotInstructions.1">
+        <source>Describe how the chatbot should respond. Do not include credentials or private data in these instructions.</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotOpenAiKey.0">
+        <source>OpenAI API key</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotOpenAiKey.1">
+        <source>Enter a new project key to replace the saved key. Leave blank to keep it. The saved key is encrypted and never displayed.</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotKeySaved">
+        <source>Key saved</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotKeyMissing">
+        <source>No usable key saved</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotRemoveKey">
+        <source>Remove the saved key</source>
+      </trans-unit>
+      <trans-unit id="tl_ai_chatbot.aiChatbotKeyInvalid">
+        <source>The OpenAI API key format is invalid. The saved key was unchanged.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
