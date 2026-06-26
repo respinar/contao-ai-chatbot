@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/default.php" source-language="en" target-language="fa">
+    <body>
+      <trans-unit id="MSC.aiChatbot.title">
+        <source>AI assistant</source>
+        <target>دستیار هوش مصنوعی</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.open">
+        <source>Open chat</source>
+        <target>باز کردن گفت‌وگو</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.close">
+        <source>Close chat</source>
+        <target>بستن گفت‌وگو</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.greeting">
+        <source>Hi! How can I help you today?</source>
+        <target>سلام! امروز چطور می‌توانم کمکتان کنم؟</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.message">
+        <source>Type a message…</source>
+        <target>پیامی بنویسید…</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.send">
+        <source>Send message</source>
+        <target>ارسال پیام</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.you">
+        <source>You</source>
+        <target>شما</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.waiting">
+        <source>Waiting for a reply…</source>
+        <target>در انتظار پاسخ…</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.unavailable">
+        <source>The chat service is currently unavailable. Please try again later.</source>
+        <target>سرویس گفت‌وگو در حال حاضر در دسترس نیست. لطفاً بعداً دوباره تلاش کنید.</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.error">
+        <source>No reply received. Please try again.</source>
+        <target>پاسخی دریافت نشد. لطفاً دوباره تلاش کنید.</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.notice">
+        <source>AI can make mistakes. Check important information.</source>
+        <target>هوش مصنوعی ممکن است اشتباه کند. اطلاعات مهم را بررسی کنید.</target>
+      </trans-unit>
+      <trans-unit id="MSC.aiChatbot.rateLimit">
+        <source>Too many messages. Please wait a minute and try again.</source>
+        <target>تعداد پیام‌ها بیش از حد مجاز است. لطفاً یک دقیقه صبر کنید و دوباره تلاش کنید.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

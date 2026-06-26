@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/modules.php" source-language="en" target-language="fa">
+    <body>
+      <trans-unit id="MOD.ai_chatbot.0">
+        <source>AI chatbot</source>
+        <target>چت‌بات هوش مصنوعی</target>
+      </trans-unit>
+      <trans-unit id="MOD.ai_chatbot.1">
+        <source>Set the chat window title and configure OpenAI.</source>
+        <target>عنوان پنجرهٔ گفت‌وگو و تنظیمات OpenAI را مدیریت کنید.</target>
+      </trans-unit>
+      <trans-unit id="FMD.ai_chatbot.0">
+        <source>AI chatbot</source>
+        <target>چت‌بات هوش مصنوعی</target>
+      </trans-unit>
+      <trans-unit id="FMD.ai_chatbot.1">
+        <source>Adds a floating chat window to the page.</source>
+        <target>یک پنجرهٔ گفت‌وگوی شناور به صفحه اضافه می‌کند.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
