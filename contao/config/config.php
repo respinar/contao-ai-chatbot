@@ -10,4 +10,6 @@ declare(strict_types=1);
  * @license MIT
  */
 
-// Contao configuration extensions can be registered here when needed.
+$GLOBALS['BE_MOD']['system']['ai_chatbot'] = [
+    'tables' => ['tl_ai_chatbot'],
+];
