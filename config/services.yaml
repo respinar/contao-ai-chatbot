@@ -9,3 +9,14 @@ services:
         exclude:
             - ../src/ContaoManager/
             - ../src/RespinarAiChatbotBundle.php
+
+    Respinar\AiChatbotBundle\Service\AI\AiProviderInterface: '@Respinar\AiChatbotBundle\Service\AI\OpenAiProvider'
+
+    # Keep the bearer token and visitor messages out of the debug HTTP profiler.
+    respinar_ai_chatbot.openai_client:
+        class: Symfony\Contracts\HttpClient\HttpClientInterface
+        factory: ['Symfony\Component\HttpClient\HttpClient', 'create']
+
+    Respinar\AiChatbotBundle\Service\AI\OpenAiProvider:
+        arguments:
+            $client: '@respinar_ai_chatbot.openai_client'
