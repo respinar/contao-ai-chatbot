@@ -5,9 +5,13 @@
     "license": "MIT",
     "require": {
         "php": "^8.3",
-        "contao/core-bundle": "^5.7"
+        "ext-sodium": "*",
+        "contao/core-bundle": "^5.7",
+        "symfony/http-client": "^7.4",
+        "symfony/rate-limiter": "^7.4"
     },
     "require-dev": {
+        "contao/manager-plugin": "^2.3.1",
         "phpunit/phpunit": "^11.0"
     },
     "autoload": {
@@ -24,11 +28,13 @@
         "contao-manager-plugin": "Respinar\\AiChatbotBundle\\ContaoManager\\Plugin"
     },
     "scripts": {
-        "test": "phpunit"
+        "test": "phpunit tests"
     },
     "config": {
         "allow-plugins": {
-            "contao/manager-plugin": true
+            "contao/manager-plugin": true,
+            "contao-components/installer": false,
+            "php-http/discovery": false
         },
         "sort-packages": true
     },
