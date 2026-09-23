@@ -14,6 +14,9 @@ namespace Respinar\AiChatbotBundle\Service\AI;
 
 interface AiProviderInterface
 {
+    /** Checks local configuration without making a provider request. */
+    public function isConfigured(): bool;
+
     /**
      * @param list<array{role: string, content: string}> $messages
      */
