@@ -1,0 +1,59 @@
+{% extends '@Contao/frontend_module/_base.html.twig' %}
+{% trans_default_domain 'contao_default' %}
+
+{% block inner %}
+    {% add 'respinar_ai_chatbot_css' to stylesheets %}
+        <link rel="stylesheet" href="{{ asset('bundles/respinaraichatbot/css/chatbot.css') }}">
+    {% endadd %}
+    {% add 'respinar_ai_chatbot_js' to body %}
+        <script defer src="{{ asset('bundles/respinaraichatbot/js/chatbot.js') }}"></script>
+    {% endadd %}
+
+    {% set title = headline.text|trim|default(chatbot_title)|default('MSC.aiChatbot.title'|trans) %}
+    <div class="rai-chat" hidden data-chat-endpoint="{{ path('respinar_ai_chatbot_message') }}"
+         data-you="{{ 'MSC.aiChatbot.you'|trans }}" data-error="{{ 'MSC.aiChatbot.error'|trans }}"
+         data-rate-limit="{{ 'MSC.aiChatbot.rateLimit'|trans }}"
+         data-unavailable="{{ 'MSC.aiChatbot.unavailable'|trans }}">
+        <button type="button" class="rai-launch" aria-haspopup="dialog" aria-expanded="false"
+                aria-label="{{ 'MSC.aiChatbot.open'|trans }}">
+            <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+                <path fill="currentColor" d="M16 3C8 3 2 8 2 15c0 3.6 1.6 6.6 4.5 9L5 30l8-3.3c9.7 1.5 17-4.1 17-11.7C30 8 24 3 16 3Z"/>
+                <path fill="var(--rai-accent)" d="M16 7c1 5 3 7 8 8-5 1-7 3-8 8-1-5-3-7-8-8 5-1 7-3 8-8Z"/>
+            </svg>
+        </button>
+        <div class="rai-panel" role="dialog" aria-label="{{ title }}" hidden>
+            <div class="rai-header">
+                <svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor" aria-hidden="true">
+                    <path d="M14 4C16 14 18 16 28 18 18 20 16 22 14 32 12 22 10 20 0 18 10 16 12 14 14 4ZM26 0Q27 5 32 6 27 7 26 12 25 7 20 6 25 5 26 0Z"/>
+                </svg>
+                <strong>{{ title }}</strong>
+                <button type="button" class="rai-close" aria-label="{{ 'MSC.aiChatbot.close'|trans }}">
+                    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <path d="M6 6L18 18M6 18L18 6"/>
+                    </svg>
+                </button>
+            </div>
+            {% if not chatbot_configured %}
+                <div class="rai-unavailable" role="status" tabindex="-1">{{ 'MSC.aiChatbot.unavailable'|trans }}</div>
+            {% else %}
+                <div class="rai-log" role="log" aria-label="{{ title }}" tabindex="0">
+                    <div class="rai-bubble" role="group" dir="auto" aria-label="{{ title }}">{{ 'MSC.aiChatbot.greeting'|trans }}</div>
+                </div>
+                <div class="rai-status" role="status">
+                    <span class="rai-wait" hidden>{{ 'MSC.aiChatbot.waiting'|trans }}</span>
+                    <span class="rai-error"></span>
+                </div>
+                <form method="post" class="rai-compose">
+                    <textarea rows="1" maxlength="2000" dir="auto" required
+                              placeholder="{{ 'MSC.aiChatbot.message'|trans }}" aria-label="{{ 'MSC.aiChatbot.message'|trans }}"></textarea>
+                    <button type="submit" class="rai-send" disabled aria-label="{{ 'MSC.aiChatbot.send'|trans }}">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 20V4m-7 7 7-7 7 7"/>
+                        </svg>
+                    </button>
+                </form>
+                <small class="rai-notice">{{ 'MSC.aiChatbot.notice'|trans }}</small>
+            {% endif %}
+        </div>
+    </div>
+{% endblock %}

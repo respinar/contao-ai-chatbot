@@ -1,0 +1,14 @@
+{% trans_default_domain 'contao_tl_ai_chatbot' %}
+
+<div class="widget clr long">
+    <h3><label for="ctrl_aiChatbotOpenAiKey">{{ 'tl_ai_chatbot.aiChatbotOpenAiKey.0'|trans }}</label></h3>
+    <input type="password" id="ctrl_aiChatbotOpenAiKey" class="tl_text" name="aiChatbotOpenAiKey"
+           autocomplete="new-password" maxlength="512" spellcheck="false"
+           pattern="sk-[a-zA-Z0-9_\-]{10,509}" title="{{ 'tl_ai_chatbot.aiChatbotKeyInvalid'|trans }}"
+           placeholder="{{ (configured ? 'tl_ai_chatbot.aiChatbotKeySaved' : 'tl_ai_chatbot.aiChatbotKeyMissing')|trans }}">
+    <p class="tl_help tl_tip">{{ 'tl_ai_chatbot.aiChatbotOpenAiKey.1'|trans }}</p>
+    {% if configured %}
+        <label><input type="checkbox" class="tl_checkbox" name="aiChatbotRemoveKey" value="1">
+            {{ 'tl_ai_chatbot.aiChatbotRemoveKey'|trans }}</label>
+    {% endif %}
+</div>
